@@ -1,17 +1,23 @@
 Welcome to the PyShell-OSVER wiki!
 This is a wiki about the "Terminal" made for beginners at making operating systems.
+
 This is my first big project, so i hope it helps anyone.
 
 --**Questions**--
+
 Should i change this to a console-based .exe file so it can work with machines that dont have python?
 
 
 ---(!cool spacer!)---
 
 --**Updates**--
+
 Update 0.03
+
 Fixed the CD and mkdir cmds
+
 Added a PyShell --mode command (Current mode is -py, can execute python commands from the PyShell)
+
 ---(!cool spacer!)---
 
 --**Commands**--
