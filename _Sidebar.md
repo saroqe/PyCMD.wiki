@@ -1,1 +1,0 @@
-Using this terminal for an operating system
