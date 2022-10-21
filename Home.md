@@ -18,8 +18,8 @@ Fixed the CD and mkdir cmds
 
 Added a PyShell --mode command (Current mode is -py, can execute python commands from the PyShell)
 
+---(!cool **update** spacer!)---
 ---(!cool spacer!)---
-
 --**Commands**--
 PyShell --osver(Tells your about your os)
 
