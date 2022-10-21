@@ -1,5 +1,6 @@
 Welcome to the PyShell-OSVER wiki!
 This is a wiki about the "Terminal" made for beginners at making operating systems.
+![Preview](https://user-images.githubusercontent.com/114414827/197189614-c454fc19-5436-438d-8f55-d80f56663b0c.png)
 
 This is my first big project, so i hope it helps anyone.
 
